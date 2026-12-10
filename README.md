@@ -1,6 +1,6 @@
 # ziweihui · 紫微讳
 
-**同一体系的两层构件：根级特权令（PRV-01）＋ 元枢算子层。**
+**同一体系的两层构件：根级特权令（PRV-01）＋ 火斗云智AIOS算子层。**
 
 > 命名即种子：紫微讳＝帝座亲赐之讳，「讳出宸极，莫见其全」。名字所对应的逻辑与架构，是从种子长出来的。
 > 正字为「紫微」（2026-12-06 宗源裁示「仍统一成紫微讳」）；早期记录中的「紫薇讳」为历史原称，保留不改。
@@ -10,7 +10,7 @@
 | 层级 | 职责 | 入口 |
 |------|------|------|
 | 根级特权令 | 全体系唯一越权口：帝座独赐、一讳一用、讳不落地 | `ziweihui.Ziweihui`（赐/验/巡三官） |
-| 元枢算子层 | 唯一可执行单元（符）：签名、逻辑体、依赖、边界四位一体 | `yuanshu`（首批四算子） |
+| 火斗云智AIOS算子层 | 唯一可执行单元（符）：签名、逻辑体、依赖、边界四位一体 | `yuanshu`（首批四算子） |
 
 ## 命名映射（道统 → 架构）
 
@@ -25,7 +25,7 @@
 逻辑本体：**越权口必须唯一、一次性、可审计——三权分立，讳值本身永不落明文。**
 不是提醒审计员别记明文，而是结构上台账里就只有指纹。
 
-### 元枢算子层（首批四算子，低风险查询/校验类）
+### 火斗云智AIOS算子层（首批四算子，低风险查询/校验类）
 
 | 算子 | 职责 | 副作用边界 |
 |------|------|-----------|
@@ -72,7 +72,7 @@ print(gate.audit_summary())               # {'grant': 1, 'verify_pass': 1, 'veri
 
 原单文件骨架 API（`describe()` / `grant()` / `use()`）收编保留，行为不变。
 
-### 元枢算子层
+### 火斗云智AIOS算子层
 
 ```python
 from yuanshu import digest, search, snapshot, lint
@@ -105,10 +105,10 @@ MIT
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
