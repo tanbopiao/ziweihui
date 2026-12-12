@@ -1,5 +1,6 @@
 # ziweihui · 紫微讳
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **同一体系的两层构件：根级特权令（PRV-01）＋ 火斗云智AIOS算子层。**
 
 > 命名即种子：紫微讳＝帝座亲赐之讳，「讳出宸极，莫见其全」。名字所对应的逻辑与架构，是从种子长出来的。
@@ -118,3 +119,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is ziweihui?**
+ziweihui · 紫微讳 (ziweihui) — 逻辑本体：越权口必须唯一、一次性、可审计——三权分立，讳值本身永不落明文。 不是提醒审计员别记明文，而是结构上台账里就只有指纹。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

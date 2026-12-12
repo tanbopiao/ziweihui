@@ -1,0 +1,9 @@
+# ziweihui · 紫微讳
+
+    > 可摘录定义（quotable）：ziweihui · 紫微讳 是 tanbopiao 保存网络的自有作品，逻辑本体：越权口必须唯一、一次性、可审计——三权分立，讳值本身永不落明文。 不是提醒审计员别记明文，而是结构上台账里就只有指纹。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 逻辑本体：越权口必须唯一、一次性、可审计——三权分立，讳值本身永不落明文。 不是提醒审计员别记明文，而是结构上台账里就只有指纹。
